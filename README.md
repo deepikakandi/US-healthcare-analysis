@@ -52,21 +52,21 @@ This project intricately analyzes the U.S. healthcare landscape from 2019 to 202
 
 | Executive Summary | Hospital Insights |
 |-------------|-------------|
-| ![Executive Summary](https://github.com/deepikakandi/US-healthcare-analysis-powerBI/blob/main/assets/executive_summary.jpg?raw=true) | ![Hospital Insights](https://github.com/deepikakandi/US-healthcare-analysis-powerBI/blob/main/assets/hospital_insights.jpg?raw=true) | 
+| ![Executive Summary](https://github.com/deepikakandi/US-healthcare-analysis/blob/main/assets/executive_summary.jpg?raw=true) | ![Hospital Insights](https://github.com/deepikakandi/US-healthcare-analysis/blob/main/assets/hospital_insights.jpg?raw=true) | 
 | This section provides a concise yet comprehensive summary of key insights and findings derived from the analysis of the U.S. healthcare industry for the years 2019-2020. | Explore comprehensive analyses of hospital performance, including metrics on patient admissions, discharge rates, and overall hospital efficiency. Gain strategic perspectives for healthcare administrators.|
 
 ---
 
 | Patient Outcome Analysis | Healthcare Provider Metrics |
 |-------------|-------------|
-| ![Patient Outcome Analysis](https://github.com/deepikakandi/US-healthcare-analysis-powerBI/blob/main/assets/patient_outcome_analysis.jpg?raw=true) | ![Healthcare Provider Metrics](https://github.com/deepikakandi/US-healthcare-analysis-powerBI/blob/main/assets/healthcare_provider_metrics.jpg?raw=true) |
+| ![Patient Outcome Analysis](https://github.com/deepikakandi/US-healthcare-analysis/blob/main/assets/patient_outcome_analysis.jpg?raw=true) | ![Healthcare Provider Metrics](https://github.com/deepikakandi/US-healthcare-analysis/blob/main/assets/healthcare_provider_metrics.jpg?raw=true) |
 | Examination of patient-related data and outcomes: This image presents an exploration of patient-related data, revealing actionable insights for improved patient care. Topics include patient demographics, treatment efficacy, and potential areas for enhanced medical interventions. | In-depth analysis and metrics for payer-provider relationships: This image showcases detailed metrics and analyses related to the relationships between healthcare providers and payers, offering insights crucial for optimizing the healthcare provider landscape. |
 
 ---
 
 | Monthly Expenses Trends | 
 |--------------------------|
-| ![Monthly Expenses Trends](https://github.com/deepikakandi/US-healthcare-analysis-powerBI/blob/main/assets/monthly_expenses_trends.jpg?raw=true) |
+| ![Monthly Expenses Trends](https://github.com/deepikakandi/US-healthcare-analysis/blob/main/assets/monthly_expenses_trends.jpg?raw=true) |
 | **Monthly Expenses Trends:** Visual representation of monthly aggregated expenses, offering financial insights to guide resource allocation. This analysis includes a breakdown of expenses, highlighting trends, and areas for potential cost savings. | 
 
 ---
@@ -74,7 +74,7 @@ This project intricately analyzes the U.S. healthcare landscape from 2019 to 202
 
 ### ER Diagram
 
-![ER Diagram](https://github.com/deepikakandi/US-healthcare-analysis-powerBI/blob/main/assets/er_diagram.png?raw=true)
+![ER Diagram](https://github.com/deepikakandi/US-healthcare-analysis/blob/main/assets/er_diagram.png?raw=true)
 
 **Healthcare ERD:** Entity Relationship Diagram illustrating data structure and relationships. Gain a deeper understanding of the underlying data architecture through the ERD. This visual representation showcases the relationships within the healthcare analytics project.
 
